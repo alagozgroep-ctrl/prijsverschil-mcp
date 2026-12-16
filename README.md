@@ -7,6 +7,7 @@ Read-only MCP server with public Dutch price data from [Prijsverschil.nl](https:
 - **Authentication:** none
 - **Official MCP Registry name:** `nl.prijsverschil/mcp`
 - **Documentation:** https://prijsverschil.nl/ai
+- **Install instructions (Claude, ChatGPT, Cursor):** https://prijsverschil.nl/mcp-server
 
 ## Tools
 

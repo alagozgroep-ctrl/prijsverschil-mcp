@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "nl.prijsverschil/mcp",
+  "title": "Prijsverschil",
+  "description": "Nederlandse winkelprijzen, prijshistorie, energie, internet, sim-only en zorgpremies. Alleen-lezen.",
+  "version": "0.5.1",
+  "websiteUrl": "https://prijsverschil.nl/mcp-server",
+  "repository": { "url": "https://github.com/alagozgroep-ctrl/prijsverschil-mcp", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://prijsverschil.nl/mcp" } ]
+}
